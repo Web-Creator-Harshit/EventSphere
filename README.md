@@ -64,3 +64,7 @@ None are seeded. Create one at `/signup` (e.g. `demo@eventsphere.test` / `Demo@1
 
 ## 7. Docs
 `docs/architecture.md`, `docs/database-er-diagram.md`, `docs/api-documentation.md`, `docs/acceptance-checklist.md`.
+
+8. Demo URL
+For Frontend: https://eventsphere-frontend-dt1p.onrender.com
+For backend: https://eventsphere-backend-k6wo.onrender.com
